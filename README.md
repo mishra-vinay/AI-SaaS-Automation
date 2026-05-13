@@ -4,14 +4,13 @@ An AI-powered document intelligence platform that converts PDFs into summaries, 
 
 This repository now contains two implementations:
 
-- **Apache static edition:** the root `index.html` app runs from XAMPP or any static host without a Node.js API.
 - **Full-stack SaaS edition:** `frontend/` and `backend/` implement the real Next.js + NestJS + PostgreSQL + Prisma + BullMQ + Redis + OpenAI architecture.
 
 For the real API-backed project, start with [docs/FULL_STACK_PROJECT.md](docs/FULL_STACK_PROJECT.md).
 
 ## Live Demo
 
-- Local Apache demo: `http://localhost/AI-PDF_SaaS/`
+- Local Apache demo: `https://www.talkforweb.in/work/AI-SaaS-Automation`
 - Hosted demo: add your Vercel, Netlify, Cloudflare Pages, or cPanel URL after deployment.
 
 ## Demo Login
