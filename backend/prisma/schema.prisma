@@ -1,0 +1,80 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum DocumentStatus {
+  uploaded
+  processing
+  completed
+  failed
+}
+
+enum EmailStatus {
+  sent
+  failed
+  drafted
+}
+
+model User {
+  id           String     @id @default(uuid())
+  name         String
+  email        String     @unique
+  passwordHash String     @map("password_hash")
+  createdAt    DateTime   @default(now()) @map("created_at")
+  updatedAt    DateTime   @updatedAt @map("updated_at")
+  documents    Document[]
+
+  @@map("users")
+}
+
+model Document {
+  id           String         @id @default(uuid())
+  userId       String         @map("user_id")
+  fileName     String         @map("file_name")
+  fileUrl      String         @map("file_url")
+  fileSize     Int            @map("file_size")
+  status       DocumentStatus @default(uploaded)
+  errorMessage String?        @map("error_message")
+  createdAt    DateTime       @default(now()) @map("created_at")
+  updatedAt    DateTime       @updatedAt @map("updated_at")
+  user         User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  report       Report?
+
+  @@index([userId])
+  @@map("documents")
+}
+
+model Report {
+  id                   String     @id @default(uuid())
+  documentId           String     @unique @map("document_id")
+  summaryShort         String     @map("summary_short") @db.Text
+  summaryLong          String     @map("summary_long") @db.Text
+  keyPoints            Json       @map("key_points")
+  actionItems          Json       @map("action_items")
+  sentiment            String
+  recommendedNextSteps Json       @map("recommended_next_steps")
+  aiModel              String     @map("ai_model")
+  createdAt            DateTime   @default(now()) @map("created_at")
+  updatedAt            DateTime   @updatedAt @map("updated_at")
+  document             Document   @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  emailLogs            EmailLog[]
+
+  @@map("reports")
+}
+
+model EmailLog {
+  id        String      @id @default(uuid())
+  reportId  String      @map("report_id")
+  sentTo    String      @map("sent_to")
+  status    EmailStatus @default(drafted)
+  createdAt DateTime    @default(now()) @map("created_at")
+  report    Report      @relation(fields: [reportId], references: [id], onDelete: Cascade)
+
+  @@index([reportId])
+  @@map("email_logs")
+}

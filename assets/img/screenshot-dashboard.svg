@@ -1,0 +1,36 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">DocuInsight AI dashboard screenshot placeholder</title>
+  <desc id="desc">Stylized dashboard preview for the static Apache edition.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf6ed"/>
+      <stop offset="0.55" stop-color="#e5f4f4"/>
+      <stop offset="1" stop-color="#f8eadb"/>
+    </linearGradient>
+    <linearGradient id="nav" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#0d2238"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect x="32" y="32" width="264" height="836" rx="30" fill="url(#nav)"/>
+  <rect x="332" y="42" width="1068" height="90" rx="26" fill="#fffdf8" opacity="0.78"/>
+  <rect x="332" y="168" width="1068" height="230" rx="34" fill="#fffdf8" opacity="0.86"/>
+  <rect x="370" y="460" width="230" height="148" rx="26" fill="#fffdf8" opacity="0.9"/>
+  <rect x="626" y="460" width="230" height="148" rx="26" fill="#fffdf8" opacity="0.9"/>
+  <rect x="882" y="460" width="230" height="148" rx="26" fill="#fffdf8" opacity="0.9"/>
+  <rect x="1138" y="460" width="230" height="148" rx="26" fill="#fffdf8" opacity="0.9"/>
+  <rect x="370" y="648" width="646" height="188" rx="26" fill="#fffdf8" opacity="0.9"/>
+  <rect x="1042" y="648" width="326" height="188" rx="26" fill="#fffdf8" opacity="0.9"/>
+  <text x="78" y="92" fill="#fffdf8" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700">DocuInsight AI</text>
+  <text x="370" y="236" fill="#111827" font-family="Georgia, serif" font-size="58" font-weight="700">Document intelligence</text>
+  <text x="372" y="296" fill="#6f7b8d" font-family="Segoe UI, sans-serif" font-size="24">Dashboard, upload queue, report history, and email exports.</text>
+  <text x="390" y="535" fill="#111827" font-family="Georgia, serif" font-size="54" font-weight="700">12</text>
+  <text x="646" y="535" fill="#111827" font-family="Georgia, serif" font-size="54" font-weight="700">9</text>
+  <text x="902" y="535" fill="#111827" font-family="Georgia, serif" font-size="54" font-weight="700">2</text>
+  <text x="1158" y="535" fill="#111827" font-family="Georgia, serif" font-size="54" font-weight="700">1</text>
+  <text x="390" y="576" fill="#6f7b8d" font-family="Segoe UI, sans-serif" font-size="18">Documents uploaded</text>
+  <text x="646" y="576" fill="#6f7b8d" font-family="Segoe UI, sans-serif" font-size="18">Reports generated</text>
+  <text x="902" y="576" fill="#6f7b8d" font-family="Segoe UI, sans-serif" font-size="18">Processing</text>
+  <text x="1158" y="576" fill="#6f7b8d" font-family="Segoe UI, sans-serif" font-size="18">Failed</text>
+</svg>

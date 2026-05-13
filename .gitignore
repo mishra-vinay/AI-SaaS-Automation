@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Next.js frontend
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/next-env.d.ts
+
+# NestJS backend
+backend/dist/
+backend/.nest/
+
+# Runtime uploads and local storage
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/storage/*
+!backend/storage/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# Prisma local artifacts
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+backend/prisma/*.sqlite
+backend/prisma/*.sqlite-journal
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Test and coverage output
+coverage/
+frontend/coverage/
+backend/coverage/
+.nyc_output/
+
+# Build and cache folders
+dist/
+build/
+.cache/
+.turbo/
+tmp/
+temp/
+
+# TypeScript
+*.tsbuildinfo
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# Local certificates and secrets
+*.pem
+*.key
+*.crt
+*.p12
